@@ -14,6 +14,8 @@ Página única em HTML, CSS e JavaScript, sem dependências nem passo de build.
 | `thumb.png` | Imagem de pré-visualização para partilha (Open Graph) |
 | `versao-laranja.html`, `thumb-laranja.png` | Versão anterior do design, guardada como referência |
 
+**Online:** https://varellacellso.github.io/Portfolio-Celso-Varela/
+
 ## Ver localmente
 
 Abra `index.html` no browser, ou sirva a pasta:
@@ -26,4 +28,4 @@ e vá a `http://localhost:8000`.
 
 ## Publicar
 
-Funciona em qualquer alojamento estático (GitHub Pages, Netlify, Vercel). Depois de publicar, troque `og:image` em `index.html` pelo endereço completo de `thumb.png` para a imagem aparecer ao partilhar o link.
+Publicado com GitHub Pages a partir do ramo `main`. Cada push para `main` atualiza o site em 1 a 2 minutos. Se mudar de endereço, atualize `og:url`, `og:image` e `canonical` em `index.html`.
