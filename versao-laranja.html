@@ -335,7 +335,7 @@ const svc=[
 document.getElementById("rows").innerHTML=svc.map((s,i)=>`<div class="row"><div class="n">Área ${i+1}</div><div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p><div class="chips">${s.c.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div>${s.v}</div></div>`).join("");
 
 const pj=[
- {t:"Plataforma Web de Auditorias",k:"Cliente",y:"2026",d:"Auditorias no terreno com modo offline, 5 perfis, relatório técnico em PDF e notificações por WhatsApp.",c:["Java 21","Spring Boot","Angular","Playwright"],u:"https://besafeauditorias.netlify.app/",
+ {t:"Plataforma Web de Auditorias",k:"Cliente",y:"2026",d:"Auditorias no terreno com modo offline, 5 perfis, relatório técnico em PDF e notificações por WhatsApp.",c:["Java 21","Spring Boot","Angular","Playwright"],
   bg:"linear-gradient(160deg,#ff8a5c,#c11b0b)",m:["Auditoria · exemplo",[["Receção",92,"C"],["Cozinha",64,"NC"],["Armazém",81,"C"]]]},
  {t:"Sistema de Gestão Clínica",k:"Saúde",y:"2025",d:"Pacientes, agenda, prontuários, pagamentos e relatórios clínicos gerados com Google Gemini.",c:["Spring Boot 3.5","Angular 21","PostgreSQL","Gemini"],
   bg:"linear-gradient(160deg,#2a2a36,#0c0c12)",m:["Agenda de hoje",[["09:00 Sessão",100,"Feito"],["10:30 Avaliação",55,"Agend."],["14:00 Nutrição",30,"Agend."]]]},
