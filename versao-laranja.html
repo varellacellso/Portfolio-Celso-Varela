@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Celso Varela portfólio</title>
+<meta name="claude:search" content="Portfólio pessoal de um desenvolvedor full stack em Java, Spring Boot e Angular. Página única em laranja-vermelho, cinzento claro e preto, com nome gigante, grelha fina, cartões flutuantes, títulos que se revelam com o scroll, texto que passa de desfocado a nítido, menu em ecrã inteiro e cartões de projetos com capturas reais que abrem numa galeria. Estilo de template de portfólio Framer moderno.">
+<meta name="description" content="Celso Varela — Full Stack Developer em Java, Spring Boot e Angular. Praia, Cabo Verde.">
+<link rel="artifact-thumbnail" href="thumb.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23e5431b'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='900' font-size='34' fill='%23fff' text-anchor='middle'%3ECV%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#e5431b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Celso Varela — Full Stack Developer">
+<meta property="og:description" content="Sistemas web full stack em Java, Spring Boot e Angular. Praia, Cabo Verde.">
+<!-- Quando alojar o site num domínio, troque por um endereço completo, ex.: https://seudominio.com/thumb.png -->
+<meta property="og:image" content="thumb.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--or:#e5431b;--or2:#c11b0b;--or3:#ff7a45;--paper:#f2f1ee;--card:#fff;--ink:#111114;--grey:#a3a3a3;--dark:#0c0c12;--line:rgba(255,255,255,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.045em;line-height:.95;text-transform:uppercase}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(72px,10vw,150px)}
+.tag{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--card);border:1px solid #e4e2dd}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--or)}
+.two .g{color:var(--grey)}
+:focus-visible{outline:3px solid var(--or3);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#intro{position:fixed;inset:0;z-index:100;background:var(--or);display:grid;place-items:center;color:#fff;transition:transform 1s cubic-bezier(.76,0,.24,1) .2s;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:20% 25%}
+#intro b{font-size:clamp(64px,14vw,200px);font-weight:900;letter-spacing:-.05em}
+#intro.out{transform:translateY(-100%)}
+</style>
+<div id="intro" aria-hidden="true"><b id="count">0</b></div>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:18px max(4vw,16px);color:var(--ink);transition:background .3s,color .3s}
+.nav.lt{color:#fff}.nav.sc{background:rgba(242,241,238,.86);backdrop-filter:blur(10px)}.nav.lt.sc{background:rgba(12,12,18,.55)}.nav.mn{background:none;color:#fff}
+.nav .logo{font-weight:800;font-size:19px;letter-spacing:-.03em}
+.nav ul{display:flex;gap:clamp(18px,4vw,64px);list-style:none;margin:0;padding:0;font-size:15px;font-weight:500}
+.burger{width:44px;height:44px;display:grid;place-content:center;gap:7px;background:none;border:0;cursor:pointer;padding:0}
+.burger i{display:block;width:30px;height:2px;background:currentColor;transition:transform .4s}
+@media(max-width:760px){.nav ul{display:none}}
+#menu{position:fixed;inset:0;z-index:55;background:var(--or2);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 max(6vw,16px);clip-path:inset(0 0 100% 0);transition:clip-path .8s cubic-bezier(.76,0,.24,1)}
+#menu.open{clip-path:inset(0 0 0 0)}
+#menu a{display:block;font-size:clamp(48px,10vw,132px);font-weight:900;letter-spacing:-.05em;line-height:.95;text-transform:uppercase;transform:translateY(40px);opacity:0;transition:transform .7s,opacity .7s,color .3s}
+#menu.open a{transform:none;opacity:1}
+#menu a:hover{color:var(--ink)}
+#menu small{margin-top:40px;font-size:15px;opacity:.8}
+body.mopen .burger i:first-child{transform:translateY(4.5px) rotate(45deg)}body.mopen .burger i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+</style>
+<nav class="nav lt" id="nav"><a class="logo" href="#topo">Celso Varela</a>
+<ul><li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#contacto">Contacto</a></li></ul>
+<button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><i></i><i></i></button></nav>
+<div id="menu" aria-hidden="true" inert>
+  <a href="#topo">Início</a><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#percurso">Percurso</a><a href="#contacto">Contacto</a>
+  <small>varellacellso255@gmail.com · (+238) 972 97 94</small>
+</div>
+
+<style>
+.hero{position:relative;min-height:100svh;background:var(--or);color:#fff;overflow:hidden;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:25% 33.33%}
+.ghost{position:absolute;top:8vh;left:-1vw;right:-1vw;font-size:26vw;font-weight:900;letter-spacing:-.06em;line-height:.8;color:rgba(255,255,255,.1);white-space:nowrap;text-align:center;pointer-events:none;will-change:transform}
+.sculpt{position:absolute;left:50%;top:52%;width:min(46vw,520px);aspect-ratio:1;translate:-50% -50%;will-change:transform}
+.ring{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 50% 50%,transparent 41%,#fff3ec 42%,#ffd2bd 52%,#f79470 60%,#c8381a 66%,transparent 67%);filter:drop-shadow(0 40px 50px rgba(90,10,0,.45))}
+.ball{position:absolute;width:30%;aspect-ratio:1;right:2%;bottom:6%;border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff 0,#ffe2d4 18%,#f6a07c 52%,#b8361a 100%);box-shadow:-30px 40px 60px rgba(90,10,0,.4)}
+.ball.s{width:12%;left:4%;top:14%;right:auto;bottom:auto}
+.hero .say{position:absolute;left:max(4vw,16px);top:24vh;max-width:250px;font-size:13px;font-weight:600;line-height:1.45;text-transform:uppercase;letter-spacing:.01em}
+.polar{position:absolute;right:max(6vw,16px);top:18vh;width:190px;background:#fff;color:var(--ink);padding:8px 8px 10px;border-radius:4px;box-shadow:0 20px 50px rgba(80,10,0,.35);will-change:transform}
+.polar img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:2px;background:var(--or3)}
+.polar div{display:flex;justify-content:space-between;font-size:12px;font-weight:600;margin-top:8px}
+.polar div span:first-child::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--or);margin-right:5px;vertical-align:1px}
+.hero .yr{position:absolute;left:max(4vw,16px);bottom:calc(clamp(64px,13vw,190px) + 40px);font-size:14px;font-weight:600}
+.hero h1{position:absolute;left:max(4vw,16px);bottom:24px;font-size:clamp(64px,13vw,190px);font-weight:900;letter-spacing:-.06em;line-height:.82}
+.talk{position:absolute;right:max(4vw,16px);bottom:36px;display:flex;gap:12px;align-items:center;background:var(--dark);color:#fff;padding:10px 12px 10px 10px;border-radius:6px;width:250px}
+.talk img{width:54px;height:54px;object-fit:cover;border-radius:3px}
+.talk b{display:block;font-size:15px}.talk small{opacity:.7;font-size:12px}
+.talk span.arr{margin-left:auto;width:34px;height:34px;display:grid;place-items:center;background:#fff;color:var(--ink);border-radius:3px;font-weight:800;transition:transform .3s}
+.talk:hover span.arr{transform:rotate(-45deg)}
+@media(max-width:760px){.polar{width:130px;top:14vh}.talk{display:none}.sculpt{width:80vw;top:50%}.hero .say{top:auto;bottom:calc(clamp(64px,13vw,190px) + 76px);max-width:220px}}
+</style>
+<header class="hero" id="topo">
+  <div class="ghost" data-px=".25">VARELA</div>
+  <div class="sculpt" id="sculpt" aria-hidden="true"><div class="ring"></div><div class="ball"></div><div class="ball s"></div></div>
+  <p class="say">Desenvolvo sistemas web full stack, simples, seguros e prontos para produção.</p>
+  <figure class="polar" data-px="-.12" style="margin:0"><img src="foto.jpg" alt="Fotografia de Celso Varela"><div><span>Praia, CV</span><span>/Full Stack</span></div></figure>
+  <div class="yr">©2026 · Java · Spring Boot · Angular</div>
+  <h1>Celso</h1>
+  <a class="talk" href="#contacto"><img src="foto.jpg" alt=""><div><small>Vamos falar</small><b>Celso Varela</b><small>Full Stack Developer</small></div><span class="arr">↗</span></a>
+</header>
+
+<style>
+.impact{background:var(--paper)}
+.impact .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.impact h2{font-size:clamp(40px,6.2vw,92px);margin-top:18px}
+.rv .w{color:#cfcdc8;transition:color .3s}.rv .w.on{color:var(--ink)}.rv .g .w.on,.rv .w.g.on{color:var(--grey)}
+.impact p{font-size:17px;color:#55555b;max-width:44ch;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(40px,6vw,80px)}
+.stat{background:var(--card);padding:clamp(20px,3vw,34px);border-radius:6px}
+.stat b{display:block;font-size:clamp(52px,7vw,96px);font-weight:800;letter-spacing:-.06em;line-height:1}
+.stat span{display:block;margin-top:10px;font-size:15px;color:#55555b}
+@media(max-width:760px){.impact .top,.stats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="impact band" id="sobre"><div class="wrap">
+  <div class="top">
+    <div><span class="tag">Sobre mim</span>
+    <h2 class="rv">Do terreno <span class="g">ao código</span> em produção</h2></div>
+    <p>Passei seis anos como agente da Polícia Nacional na Boavista: fronteira, videovigilância e patrulha. Hoje desenvolvo o software que a polícia usa todos os dias. Conheço por dentro os processos que os sistemas têm de servir, e foi assim que desenvolvi, por iniciativa própria, módulos do SIGOIC que estão em produção.</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><b data-n="6">0</b><span>anos como agente no terreno, antes de programar</span></div>
+    <div class="stat"><b data-n="5">0</b><span>projetos full stack desenvolvidos para clientes</span></div>
+    <div class="stat"><b data-n="3">0</b><span>módulos do SIGOIC em produção ou em desenvolvimento</span></div>
+  </div>
+</div></section>
+
+<style>
+.svc{background:var(--card)}
+.svc h2{font-size:clamp(40px,6.2vw,92px);margin:18px 0 clamp(36px,5vw,70px)}
+.row{display:grid;grid-template-columns:80px minmax(0,1fr) minmax(0,.9fr);gap:clamp(16px,3vw,40px);padding-block:clamp(28px,4vw,44px);border-top:1px solid #e7e5e0;align-items:start}
+.row .n{font-size:14px;font-weight:600;color:var(--grey)}
+.row .n::before{content:"✶ ";color:var(--or)}
+.row h3{font-size:clamp(26px,3vw,40px);color:var(--or)}
+.row p{margin:12px 0 16px;color:#55555b;max-width:46ch}
+.chips{display:flex;flex-wrap:wrap;gap:7px}.chips span{font-size:13px;font-weight:600;padding:5px 10px;background:var(--paper);border-radius:4px}
+.vis{aspect-ratio:16/10;border-radius:6px;overflow:hidden;position:relative;background:var(--b)}
+.vis i{position:absolute;border-radius:50%}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="svc band" id="servicos"><div class="wrap">
+  <span class="tag">O que faço</span>
+  <h2 class="rv">Sistemas que <span class="g">funcionam no mundo real</span></h2>
+  <div id="rows"></div>
+</div></section>
+
+<style>
+.work{background:var(--paper)}
+.work .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,64px)}
+.work h2{font-size:clamp(44px,7vw,104px);margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,30px)}
+.pj{background:var(--card);padding:10px 10px 16px;border-radius:6px;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.pj:nth-child(even){margin-top:clamp(0px,8vw,110px)}
+.pj:hover{transform:translateY(-6px)}
+.pj .vis{aspect-ratio:4/3.2}
+.pj .meta{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:600;margin:12px 6px 6px;color:#55555b}
+.pj .meta span:first-child::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--or);margin-right:6px;vertical-align:1px}
+.pj h3{font-size:clamp(22px,2.2vw,30px);letter-spacing:-.035em;margin:4px 6px 8px;text-transform:none}
+.pj p{margin:0 6px 12px;color:#55555b;font-size:15px}
+.pj .chips{margin:0 6px}
+.shot{position:absolute;inset:9% 7% -3% 7%;padding:0;border:0;border-radius:8px 8px 0 0;overflow:hidden;background:#111;cursor:zoom-in;box-shadow:0 -10px 40px rgba(0,0,0,.25);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.shot::before{content:"";position:absolute;inset:0 0 auto;height:18px;background-color:#f4f3f0;background-repeat:no-repeat;z-index:1;background-image:radial-gradient(circle at 10px 9px,var(--or) 3px,transparent 3.5px),radial-gradient(circle at 22px 9px,#ccc 3px,transparent 3.5px),radial-gradient(circle at 34px 9px,#ccc 3px,transparent 3.5px)}
+.shot img{display:block;width:100%;height:auto;margin-top:18px}
+.shot span{position:absolute;right:10px;bottom:12px;z-index:1;background:rgba(12,12,18,.82);color:#fff;font-size:12px;font-weight:700;padding:5px 9px;border-radius:4px}
+.pj:hover .shot{transform:translateY(-12px)}
+.gbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 6px 0 14px;border:0;border-radius:4px;background:var(--ink);color:#fff;font:inherit;font-weight:700;cursor:pointer;margin-right:auto}
+.gbtn i{font-style:normal;width:28px;height:28px;display:grid;place-items:center;background:#fff;color:var(--ink);border-radius:3px}
+.gbtn:hover{background:var(--or2)}
+#gal{width:min(1200px,96vw);max-width:none;max-height:94vh;padding:0;border:0;border-radius:8px;background:var(--dark);color:#fff;overflow:hidden}
+#gal::backdrop{background:rgba(12,12,18,.82);backdrop-filter:blur(4px)}
+#gal header{display:flex;align-items:center;gap:10px;padding:12px 12px 12px 20px;border-bottom:1px solid rgba(255,255,255,.12)}
+#gal h3{font-size:clamp(18px,2.2vw,26px);text-transform:none;letter-spacing:-.03em;margin-right:auto}
+#gal header button{width:44px;height:44px;border:0;border-radius:4px;background:rgba(255,255,255,.1);color:#fff;font:700 20px/1 inherit;cursor:pointer}
+#gal header button:hover{background:var(--or)}
+#gtrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+#gtrack::-webkit-scrollbar{display:none}
+#gtrack figure{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:start;display:flex;flex-direction:column}
+#gtrack img{display:block;width:100%;max-height:calc(94vh - 120px);object-fit:contain;background:#000}
+#gtrack figure.mob img{background:repeating-linear-gradient(135deg,#15151d 0 12px,#111118 12px 24px)}
+#gtrack figcaption{padding:12px 20px 16px;font-size:14px;font-weight:600;opacity:.8}
+.pj .go{display:flex;align-items:center;gap:10px;margin:16px 6px 0;padding-top:14px;border-top:1px solid #efede8;font-size:14px;font-weight:700;min-height:44px}
+.pj .go a{display:inline-flex;align-items:center;gap:8px;color:var(--or2)}
+.pj .go a i{font-style:normal;width:28px;height:28px;display:grid;place-items:center;background:var(--or);color:#fff;border-radius:3px;transition:transform .3s}
+.pj .go a:hover i{transform:rotate(-45deg)}
+.pj .go span{color:#77777d;font-weight:600}
+.pj .go span::before{content:"";display:inline-block;width:9px;height:9px;border:2px solid currentColor;border-radius:2px;margin-right:7px;vertical-align:-1px}
+.mockw{position:absolute;inset:auto 9% -4% 9%;height:72%;background:#fff;border-radius:8px 8px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.18);padding:12px;font-size:12px;color:var(--ink);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.pj:hover .mockw{transform:translateY(-12px)}
+.mockw .dots{display:flex;gap:5px;margin-bottom:10px}.mockw .dots i{position:static;width:8px;height:8px;background:#ddd}
+.mockw .dots i:first-child{background:var(--or)}
+.mockw .ln{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #f0efec}
+.mockw .ln b{flex:1;font-weight:600}.mockw .ln u{flex:1.1;height:6px;border-radius:3px;background:#f0efec;position:relative;overflow:hidden;text-decoration:none}
+.mockw .ln u s{position:absolute;inset:0 auto 0 0;background:var(--or);border-radius:3px}
+.mockw .ln em{font-style:normal;font-weight:700;font-size:11px;color:var(--or2)}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.pj:nth-child(even){margin-top:0}}
+</style>
+<section class="work band" id="projetos"><div class="wrap">
+  <div class="head"><div><span class="tag">Portfólio</span><h2 class="rv">Os meus <span class="g">projetos.</span></h2></div>
+  <p style="max-width:36ch;color:#55555b;margin:0">Sistemas completos, do levantamento de requisitos à publicação. Os projetos com capturas mostram os ecrãs reais: clique para ver. Os restantes usam esboços ilustrativos com dados fictícios.</p></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.proc{background:var(--card);text-align:center}
+.proc h2{font-size:clamp(40px,6vw,88px);margin:18px auto clamp(40px,5vw,70px)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;text-align:left}
+.step{background:var(--dark);color:#fff;border-radius:6px;padding:22px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;transition:background .4s,transform .4s}
+.step:nth-child(even){transform:translateY(16px)}
+.step:hover{background:var(--or2)}
+.step b{font-size:13px;color:var(--or3);font-weight:700}.step:hover b{color:#fff}
+.step h3{font-size:20px;letter-spacing:-.02em;margin-top:12px}
+.step p{margin:0;font-size:14px;opacity:.75}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.step{min-height:200px}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}.step:nth-child(even){transform:none}}
+</style>
+<section class="proc band"><div class="wrap">
+  <span class="tag">Como trabalho</span>
+  <h2 class="rv">Um processo <span class="g">que entrega</span></h2>
+  <div class="steps">
+    <div class="step"><div><b>Passo 1</b><h3>Levantamento</h3></div><p>Ouço quem vai usar o sistema e transformo necessidades em requisitos claros.</p></div>
+    <div class="step"><div><b>Passo 2</b><h3>Modelação</h3></div><p>Desenho a arquitetura, o modelo de dados e as APIs antes de escrever código.</p></div>
+    <div class="step"><div><b>Passo 3</b><h3>Desenvolvimento</h3></div><p>Backend em Spring Boot, frontend em Angular ou React, com testes automáticos.</p></div>
+    <div class="step"><div><b>Passo 4</b><h3>Produção</h3></div><p>Docker, CI/CD e documentação, com apoio aos testes de aceitação.</p></div>
+  </div>
+</div></section>
+
+<style>
+.dk{background:var(--dark);color:#fff}
+.dk .big{font-size:clamp(48px,9vw,140px);font-weight:900;letter-spacing:-.06em;line-height:.88;text-transform:uppercase;filter:blur(var(--bl,0px));opacity:var(--op,1);will-change:filter}
+.dk .tag{background:transparent;border-color:rgba(255,255,255,.25);color:#fff}
+.tl{margin-top:clamp(40px,6vw,90px)}
+.tr{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) minmax(0,1.2fr);gap:clamp(12px,3vw,40px);padding:clamp(22px,3vw,34px) 0;border-top:1px solid rgba(255,255,255,.14);align-items:baseline;transition:padding .4s}
+.tr:hover{padding-left:14px}
+.tr .y{font-size:14px;font-weight:600;color:var(--or3)}
+.tr h3{font-size:clamp(22px,2.6vw,34px);text-transform:none;letter-spacing:-.035em}
+.tr h3 small{display:block;font-size:14px;font-weight:500;opacity:.6;letter-spacing:0;margin-top:6px}
+.tr p{margin:0;opacity:.75;font-size:15px}
+@media(max-width:760px){.tr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="dk band" id="percurso"><div class="wrap">
+  <span class="tag">Percurso</span>
+  <div class="big blr" style="margin-top:22px">O meu<br>percurso</div>
+  <div class="tl">
+    <div class="tr"><div class="y">05/2025 — atual</div><h3>Full Stack Developer<small>Polícia Nacional de Cabo Verde · Divisão de TI</small></h3><p>SIGOIC em produção: gestão de turnos com rotação automática, ficha de detido e gestão de celas, infrações rodoviárias, dashboards e CI/CD.</p></div>
+    <div class="tr"><div class="y">2025 — atual</div><h3>Desenvolvedor freelance<small>Projetos para clientes</small></h3><p>Plataformas web, sistemas de gestão e websites, da análise à publicação.</p></div>
+    <div class="tr"><div class="y">10/2024 — atual</div><h3>Técnico de Sistemas e Bases de Dados<small>Labanta Academia · TECHPARK · Nível 4</small></h3><p>Administração de sistemas, redes, segurança e bases de dados.</p></div>
+    <div class="tr"><div class="y">06/2018 — 09/2024</div><h3>Agente da Polícia Nacional<small>Ilha da Boavista</small></h3><p>Controlo de fronteira, operador de videovigilância e patrulhamento.</p></div>
+    <div class="tr"><div class="y">2014 — 2018</div><h3>Designer gráfico<small>Gráfica da Praia · Printer Center</small></h3><p>Paginação, preparação para impressão e artes para estampagem têxtil.</p></div>
+  </div>
+</div></section>
+
+<style>
+.mq{background:var(--or);color:#fff;overflow:hidden;padding:26px 0}
+.mq div{display:flex;width:max-content;animation:mq 38s linear infinite}
+.mq span{font-size:clamp(36px,6vw,84px);font-weight:900;letter-spacing:-.05em;text-transform:uppercase;padding-right:.6em;white-space:nowrap}
+.mq span:nth-child(even){color:transparent;-webkit-text-stroke:1.5px #fff}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-label="Tecnologias: Java, Spring Boot, Angular, PostgreSQL, Docker, TypeScript, React, Next.js, Playwright, GitHub Actions"><div id="mqi"></div></div>
+
+<style>
+.ct{background:var(--paper)}
+.ct .big{font-size:clamp(56px,12vw,190px);font-weight:900;letter-spacing:-.065em;line-height:.85;text-transform:uppercase;filter:blur(var(--bl,0px));opacity:var(--op,1)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);margin-top:clamp(40px,6vw,80px);align-items:end}
+.cgrid h3{font-size:clamp(30px,4vw,52px)}
+.cgrid h3 .g{color:var(--grey)}
+.cinfo{display:grid;gap:18px}
+.cinfo div{border-top:1px solid #dcdad5;padding-top:12px}
+.cinfo small{display:block;font-size:13px;color:#77777d;font-weight:600}
+.cinfo a,.cinfo span{font-size:clamp(18px,2vw,24px);font-weight:700;letter-spacing:-.02em;overflow-wrap:anywhere}
+.cbtn{display:inline-flex;align-items:center;gap:12px;margin-top:26px;min-height:52px;padding:0 10px 0 22px;background:var(--or);color:#fff;font-weight:700;border-radius:4px;transition:background .3s}
+.cbtn i{font-style:normal;background:#fff;color:var(--or);width:34px;height:34px;display:grid;place-items:center;border-radius:3px}
+.cbtn:hover{background:var(--ink)}
+.cbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.cbtns .cbtn{margin-top:0}
+.cbtn.cp{background:transparent;color:var(--ink);border:2px solid var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.cbtn.cp i{background:var(--ink);color:#fff}.cbtn.cp:hover{background:var(--ink);color:#fff}.cbtn.cp:hover i{background:#fff;color:var(--ink)}
+.cmsg{min-height:1.5em;margin:10px 0 0;font-size:14px;font-weight:600;color:var(--or2)}
+@media(max-width:760px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--card);overflow:hidden;padding-top:clamp(48px,6vw,80px)}
+.fcols{display:flex;flex-wrap:wrap;gap:clamp(30px,8vw,120px);font-size:15px}
+.fcols small{display:block;color:#77777d;margin-bottom:10px}
+.fcols a{display:block;padding:3px 0;font-weight:600}.fcols a:hover{color:var(--or)}
+.fname{font-size:clamp(90px,24vw,360px);font-weight:900;letter-spacing:-.07em;line-height:.78;margin:clamp(30px,5vw,60px) 0 0 -.04em;white-space:nowrap}
+.fbar{background:var(--ink);color:#fff;font-size:13px;padding:14px 0}
+.fbar .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+<section class="ct band" id="contacto"><div class="wrap">
+  <span class="tag">Pronto para começar?</span>
+  <div class="big blr" style="margin-top:20px">Vamos<br>falar</div>
+  <div class="cgrid">
+    <div><h3>Tem um sistema <span class="g">para construir?</span></h3>
+      <div class="cbtns"><a class="cbtn" href="mailto:varellacellso255@gmail.com">Enviar e-mail <i>↗</i></a>
+      <button class="cbtn cp" id="copy" type="button" data-mail="varellacellso255@gmail.com">Copiar e-mail <i>⧉</i></button></div>
+      <p class="cmsg" id="cmsg" role="status" aria-live="polite"></p></div>
+    <div class="cinfo">
+      <div><small>E-mail</small><a href="mailto:varellacellso255@gmail.com">varellacellso255@gmail.com</a></div>
+      <div><small>Telefone</small><span>(+238) 972 97 94</span></div>
+      <div><small>Localização</small><span>Praia, Cabo Verde</span></div>
+    </div>
+  </div>
+</div></section>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><small>Navegação</small><a href="#topo">Início</a><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#contacto">Contacto</a></div>
+    <div><small>Redes</small><a href="https://github.com/varellacellso">GitHub ↗</a></div>
+    <div style="max-width:300px"><small>Celso Varela</small>Full Stack Developer em Java, Spring Boot e Angular, a construir sistemas para o setor público e para clientes.</div>
+  </div>
+  <div class="fname" data-px=".12">Celso</div>
+</div>
+<div class="fbar"><div class="wrap"><span>© 2026 Celso Patrick Ribeiro Varela</span><span>Praia, Cabo Verde</span></div></div>
+</footer>
+
+<dialog id="gal" aria-labelledby="gtit">
+  <header><h3 id="gtit">Ecrãs</h3><button id="gprev" type="button" aria-label="Ecrã anterior">←</button><button id="gnext" type="button" aria-label="Ecrã seguinte">→</button><button id="gclose" type="button" aria-label="Fechar">✕</button></header>
+  <div id="gtrack"></div>
+</dialog>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* visuais abstratos: esferas e anéis em gradiente */
+const art=(bg,shapes)=>`<div class="vis" style="--b:${bg}">${shapes.map(s=>`<i style="${s}"></i>`).join("")}`;
+const sph=(x,y,w,c1,c2)=>`left:${x}%;top:${y}%;width:${w}%;aspect-ratio:1;background:radial-gradient(circle at 32% 28%,#fff 0,${c1} 35%,${c2} 100%);box-shadow:-14px 22px 40px rgba(0,0,0,.25)`;
+const rng=(x,y,w,c)=>`left:${x}%;top:${y}%;width:${w}%;aspect-ratio:1;background:radial-gradient(circle,transparent 46%,#fff 47%,${c} 62%,transparent 63%)`;
+
+const svc=[
+ {t:"Backend & APIs",d:"APIs REST seguras em Java e Spring Boot, com autenticação JWT/OAuth2, PostgreSQL e migrações com Flyway.",c:["Java 21","Spring Boot","Spring Security","PostgreSQL","Flyway"],
+  v:art("linear-gradient(135deg,#f6a07c,#c11b0b)",[sph(52,18,40,"#ffb08f","#b8361a"),rng(6,30,42,"#e5431b")])},
+ {t:"Frontend & PWA",d:"Interfaces em Angular, React e Next.js, rápidas e responsivas, com modo offline quando é preciso.",c:["Angular","React","Next.js","TypeScript","Tailwind"],
+  v:art("linear-gradient(135deg,#1c1c26,#3a1a12)",[rng(40,6,54,"#ff7a45"),sph(10,48,26,"#ff9a6c","#7a1a08")])},
+ {t:"Sistemas de gestão",d:"Do levantamento de requisitos à produção: perfis de acesso, relatórios em PDF, auditoria, Docker e CI/CD.",c:["Docker","GitHub Actions","Playwright","Gemini","PDF"],
+  v:art("linear-gradient(135deg,#ffd9c7,#f28a5f)",[sph(56,40,34,"#fff","#e5431b"),sph(18,12,18,"#ffe0d2","#c8381a")])}
+];
+document.getElementById("rows").innerHTML=svc.map((s,i)=>`<div class="row"><div class="n">Área ${i+1}</div><div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p><div class="chips">${s.c.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div>${s.v}</div></div>`).join("");
+
+const pj=[
+ {t:"Plataforma Web de Auditorias",k:"Cliente",y:"2026",d:"Auditorias no terreno com modo offline, 5 perfis, relatório técnico em PDF e notificações por WhatsApp.",c:["Java 21","Spring Boot","Angular","Playwright"],u:"https://besafeauditorias.netlify.app/",
+  bg:"linear-gradient(160deg,#ff8a5c,#c11b0b)",m:["Auditoria · exemplo",[["Receção",92,"C"],["Cozinha",64,"NC"],["Armazém",81,"C"]]]},
+ {t:"Sistema de Gestão Clínica",k:"Saúde",y:"2025",d:"Pacientes, agenda, prontuários, pagamentos e relatórios clínicos gerados com Google Gemini.",c:["Spring Boot 3.5","Angular 21","PostgreSQL","Gemini"],
+  bg:"linear-gradient(160deg,#2a2a36,#0c0c12)",m:["Agenda de hoje",[["09:00 Sessão",100,"Feito"],["10:30 Avaliação",55,"Agend."],["14:00 Nutrição",30,"Agend."]]]},
+ {t:"Assessoria Migratória",k:"Website",y:"2026",d:"Simulador de visto em 3 passos, marcações online sem sobreposição e painel de administração.",c:["Angular 21","SSR","Tailwind","Leaflet"],
+  s:[["assessoria-1","Página inicial"],["assessoria-2","Simulador de visto em 3 passos"],["assessoria-3","Marcação de consultas online"],["assessoria-m","Versão telemóvel"]],
+  bg:"linear-gradient(160deg,#ffd2bd,#f0794b)",m:["Simulador de visto",[["Estudo",40,"1/3"],["CPLP",85,"Ideal"],["Trabalho",50,"2/3"]]]},
+ {t:"Agência de Viagens",k:"Website",y:"2026",d:"Site em 3 línguas com globo 3D interativo, SEO e publicação automática no Cloudflare Pages.",c:["Astro","React","Three.js","Tailwind"],
+  s:[["viagens-1","Página inicial"],["viagens-2","Globo 3D interativo com rotas"],["viagens-3","Mapa das ilhas de Cabo Verde"],["viagens-m","Versão telemóvel"]],
+  bg:"linear-gradient(160deg,#e5431b,#6b0a04)",m:["Destinos",[["Santo Antão",90,"PT"],["Lisboa",70,"EN"],["Paris",55,"FR"]]]},
+ {t:"StadiumLED",k:"PWA",y:"2026",d:"Placar para ecrã LED de estádio: cronómetro oficial, compensação e seleções, a funcionar offline.",c:["Angular 21","PWA","Tailwind"],
+  s:[["stadium-1","Consola do operador com placar"],["stadium-3","Animação de golo no telão"],["stadium-2","Seleção de equipas e clubes"]],
+  bg:"linear-gradient(160deg,#1c1c26,#4a160a)",m:["CPV 2 – 1 ANG",[["1.ª parte",100,"45:00"],["2.ª parte",62,"73:12"],["Compensação",0,"+4"]]]},
+ {t:"SIGOIC",k:"Polícia Nacional",y:"2025",d:"Módulos do sistema policial em produção. Por ser um sistema interno, não mostro ecrãs nem código.",c:["Java","Spring Boot","Angular","Docker"],
+  bg:"linear-gradient(160deg,#f2f1ee,#d9d6cf)",m:null}
+];
+document.getElementById("grid").innerHTML=pj.map((p,i)=>`<article class="pj">
+ <div class="vis" style="--b:${p.bg}">${p.s?`<button class="shot" type="button" data-g="${i}" aria-label="Ver ecrãs de ${esc(p.t)}"><img src="capturas/${esc(p.s[0][0])}.webp" alt="" loading="lazy" decoding="async"><span>${p.s.length} ecrãs</span></button>`:p.m?`<div class="mockw" aria-hidden="true"><div class="dots"><i></i><i></i><i></i></div><b style="font-size:13px">${esc(p.m[0])}</b>${p.m[1].map(r=>`<div class="ln"><b>${esc(r[0])}</b><u><s style="width:${r[1]}%"></s></u><em>${esc(r[2])}</em></div>`).join("")}</div>`:`<i style="${sph(30,18,40,"#ffb08f","#c11b0b")}"></i><i style="${rng(52,40,40,"#e5431b")}"></i><div style="position:absolute;left:8%;bottom:8%;font-weight:900;font-size:clamp(34px,4vw,56px);letter-spacing:-.05em;color:#111">EM PRODUÇÃO</div>`}</div>
+ <div class="meta"><span>${esc(p.k)}</span><span>/${esc(p.y)}</span></div>
+ <h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="chips">${p.c.map(x=>`<span>${esc(x)}</span>`).join("")}</div>
+ <div class="go">${p.s?`<button class="gbtn" type="button" data-g="${i}">Ver ecrãs <i>⤢</i></button>`:""}${p.u?`<a href="${esc(p.u)}" target="_blank" rel="noopener">Ver site <i>↗</i></a>`:`<span>${p.m?"Código privado":"Sistema interno · código privado"}</span>`}</div></article>`).join("");
+
+/* galeria de ecrãs */
+const dlg=document.getElementById("gal"),track=document.getElementById("gtrack"),gtit=document.getElementById("gtit");
+let gi=0,gn=0;
+const gshow=k=>{gi=Math.max(0,Math.min(gn-1,k));track.children[gi]?.scrollIntoView({behavior:reduce?"auto":"smooth",inline:"start",block:"nearest"})};
+const gopen=(n,from)=>{const p=pj[n];gn=p.s.length;gtit.textContent=p.t;
+ track.innerHTML=p.s.map(([f,c],k)=>`<figure class="${f.endsWith("-m")?"mob":""}"><img src="capturas/${esc(f)}.webp" alt="${esc(p.t)}: ${esc(c)}" decoding="async"><figcaption>${esc(c)} · ${k+1}/${gn}</figcaption></figure>`).join("");
+ dlg._from=from;dlg.showModal();track.scrollLeft=0;gi=0};
+document.getElementById("grid").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(b)gopen(+b.dataset.g,b)});
+document.getElementById("gprev").addEventListener("click",()=>gshow(gi-1));
+document.getElementById("gnext").addEventListener("click",()=>gshow(gi+1));
+document.getElementById("gclose").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();gshow(gi+1)}if(e.key==="ArrowLeft"){e.preventDefault();gshow(gi-1)}});
+dlg.addEventListener("close",()=>{track.innerHTML="";dlg._from?.focus()});
+const gio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)gi=[...track.children].indexOf(e.target)}),{root:track,threshold:.6});
+new MutationObserver(()=>[...track.children].forEach(c=>gio.observe(c))).observe(track,{childList:true});
+
+const tech=["Java","Spring Boot","Angular","PostgreSQL","Docker","TypeScript","React","Next.js","Playwright","GitHub Actions"];
+const half=tech.map(t=>`<span>${t}</span>`).join("");document.getElementById("mqi").innerHTML=half+half;
+
+/* títulos: palavras que passam de cinzento claro a escuro */
+const rvs=[...document.querySelectorAll(".rv")];
+rvs.forEach(h=>{const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t.trim()){f.append(t);return}const s=document.createElement("span");s.className="w";s.textContent=t;f.append(s)});c.replaceWith(f)}else walk(c)})};walk(h);h._w=[...h.querySelectorAll(".w")]});
+
+/* intro */
+const intro=document.getElementById("intro"),cnt=document.getElementById("count");
+let seen=false;try{seen=sessionStorage.getItem("cv-intro")==="1";sessionStorage.setItem("cv-intro","1")}catch(e){}
+if(reduce||seen){intro.remove()}else{let k=0;const t0=performance.now();const tick=now=>{k=Math.min(100,Math.round((now-t0)/6));cnt.textContent=k;if(k<100)requestAnimationFrame(tick);else{intro.classList.add("out");setTimeout(()=>intro.remove(),1300)}};requestAnimationFrame(tick)}
+
+/* menu */
+const nav=document.getElementById("nav"),darkSecs=[...document.querySelectorAll(".hero,.dk,.mq")];
+const burger=document.getElementById("burger"),menu=document.getElementById("menu");
+const setMenu=o=>{document.body.classList.toggle("mopen",o);nav.classList.toggle("mn",o);menu.classList.toggle("open",o);menu.setAttribute("aria-hidden",!o);menu.inert=!o;if(o)menu.querySelector("a").focus({preventScroll:true});burger.setAttribute("aria-expanded",o);burger.setAttribute("aria-label",o?"Fechar menu":"Abrir menu")};
+burger.addEventListener("click",()=>setMenu(!menu.classList.contains("open")));
+menu.querySelectorAll("a").forEach((a,i)=>{a.style.transitionDelay=(.15+i*.06)+"s";a.addEventListener("click",()=>setMenu(false))});
+addEventListener("keydown",e=>{if(e.key==="Escape")setMenu(false)});
+
+/* copiar e-mail */
+const cp=document.getElementById("copy"),cmsg=document.getElementById("cmsg");
+cp.addEventListener("click",async()=>{const m=cp.dataset.mail;try{await navigator.clipboard.writeText(m);cmsg.textContent="E-mail copiado."}catch(e){const r=document.createRange();const a=document.querySelector(".cinfo a");r.selectNodeContents(a);const s=getSelection();s.removeAllRanges();s.addRange(r);cmsg.textContent="Não deu para copiar automaticamente: o e-mail ficou selecionado, use Ctrl+C."}});
+
+/* contadores */
+const nums=[...document.querySelectorAll("[data-n]")];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const n=+e.target.dataset.n;if(reduce){e.target.textContent=n;return}let i=0;const st=()=>{i++;e.target.textContent=i;if(i<n)setTimeout(st,120)};st()}),{threshold:.6});
+nums.forEach(n=>io.observe(n));
+
+/* parallax e scroll */
+const px=[...document.querySelectorAll("[data-px]")],sculpt=document.getElementById("sculpt"),blr=[...document.querySelectorAll(".blr")];
+let mx=0,my=0,tick=false;
+const frame=()=>{tick=false;const h=innerHeight,y=scrollY;
+ nav.classList.toggle("sc",y>40);nav.classList.toggle("lt",darkSecs.some(d=>{const b=d.getBoundingClientRect();return b.top<=30&&b.bottom>=30}));
+ rvs.forEach(r=>{const b=r.getBoundingClientRect();const p=Math.min(1,Math.max(0,(h*.9-b.top)/(h*.5)));const n=reduce?r._w.length:Math.round(p*r._w.length);r._w.forEach((w,i)=>w.classList.toggle("on",i<n))});
+ if(reduce)return;
+ px.forEach(e=>{const b=e.getBoundingClientRect();e.style.transform=`translate3d(0,${(b.top+b.height/2-h/2)*-e.dataset.px}px,0)`});
+ if(y<h*1.2)sculpt.style.transform=`translate3d(${mx*24}px,${y*.25+my*24}px,0) rotate(${y*.04+mx*6}deg)`;
+ blr.forEach(e=>{const b=e.getBoundingClientRect();const p=Math.min(1,Math.max(0,(h*.95-b.top)/(h*.55)));e.style.setProperty("--bl",(14*(1-p)).toFixed(1)+"px");e.style.setProperty("--op",(.25+.75*p).toFixed(2))});
+};
+const req=()=>{if(!tick){tick=true;requestAnimationFrame(frame)}};
+addEventListener("scroll",req,{passive:true});addEventListener("resize",req);
+addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;req()},{passive:true});
+frame();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Celso Varela portfólio</title>
+<meta name="claude:search" content="Portfólio pessoal de um desenvolvedor full stack em Java, Spring Boot e Angular. Página clara com manchas de cor desfocadas, cartões de vidro fosco e gradiente azul para rosa, foto num anel colorido com um cartão de código a flutuar, modo escuro, projetos com capturas reais numa galeria e percurso em linha do tempo. Estilo de template de portfólio de programador moderno.">
+<meta name="description" content="Celso Varela — Full Stack Developer em Java, Spring Boot e Angular. Praia, Cabo Verde.">
+<link rel="artifact-thumbnail" href="thumb.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%233b6cf6'/%3E%3Cstop offset='1' stop-color='%23e2468f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='900' font-size='28' fill='%23fff' text-anchor='middle'%3ECV%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#3b6cf6">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Celso Varela — Full Stack Developer">
+<meta property="og:description" content="Sistemas web full stack em Java, Spring Boot e Angular. Praia, Cabo Verde.">
+<!-- Quando alojar o site num domínio, troque por um endereço completo, ex.: https://seudominio.com/thumb.png -->
+<meta property="og:image" content="thumb.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script>try{const t=localStorage.getItem("cv-tema");if(t&&!document.documentElement.dataset.theme)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{color-scheme:light;--bg:#f6f7fc;--bg2:#eef0f8;--card:rgba(255,255,255,.72);--solid:#fff;--line:rgba(30,35,70,.09);--ink:#12142a;--mut:#5b5f78;--blue:#3b6cf6;--pink:#e2468f;--violet:#8b5cf6;--grad:linear-gradient(120deg,var(--blue),var(--violet) 55%,var(--pink));--shadow:0 18px 50px rgba(40,50,120,.12);--blob:.55}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b0d1a;--bg2:#11142a;--card:rgba(24,27,52,.7);--solid:#161936;--line:rgba(255,255,255,.09);--ink:#eef0ff;--mut:#a3a8c8;--blue:#6b8dff;--pink:#ff6aa9;--violet:#a78bfa;--shadow:0 18px 50px rgba(0,0,0,.45);--blob:.32}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){color-scheme:dark;--bg:#0b0d1a;--bg2:#11142a;--card:rgba(24,27,52,.7);--solid:#161936;--line:rgba(255,255,255,.09);--ink:#eef0ff;--mut:#a3a8c8;--blue:#6b8dff;--pink:#ff6aa9;--violet:#a78bfa;--shadow:0 18px 50px rgba(0,0,0,.45);--blob:.32}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;transition:background .4s,color .4s}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;letter-spacing:-.025em;line-height:1.08}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(4vw,16px)}
+section{position:relative;padding-block:clamp(72px,9vw,120px)}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(10px)}
+.pill.c{color:var(--violet);background:color-mix(in srgb,var(--violet) 12%,transparent);border-color:transparent}
+.head{text-align:center;max-width:640px;margin:0 auto clamp(40px,5vw,64px)}
+.head h2{font-size:clamp(32px,4.6vw,52px);margin:14px 0 12px}
+.head p{color:var(--mut);margin:0}
+.glass{background:var(--card);border:1px solid var(--line);border-radius:20px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:var(--shadow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:12px;font-weight:700;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn.p{background:var(--grad);color:#fff;box-shadow:0 10px 26px color-mix(in srgb,var(--violet) 35%,transparent)}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 14px 34px color-mix(in srgb,var(--pink) 40%,transparent)}
+.btn.o{background:var(--solid);border:1.5px solid var(--line)}
+.btn.o:hover{border-color:var(--violet);transform:translateY(-2px)}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:6px}
+.blobs{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.blobs i{position:absolute;border-radius:50%;filter:blur(90px);opacity:var(--blob);animation:drift 22s ease-in-out infinite alternate}
+.blobs i:nth-child(1){width:46vw;height:46vw;left:-10vw;top:-12vw;background:#9db4ff}
+.blobs i:nth-child(2){width:40vw;height:40vw;right:-8vw;top:6vh;background:#f6a8d0;animation-delay:-7s}
+.blobs i:nth-child(3){width:36vw;height:36vw;left:30vw;bottom:-14vw;background:#9fe3f5;animation-delay:-13s}
+@keyframes drift{to{transform:translate(4vw,6vh) scale(1.12)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+.nav.sc{background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo b{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:var(--grad);color:#fff;font:800 16px Sora,sans-serif}
+.logo span{display:flex;flex-direction:column;line-height:1.15;font-weight:800;font-family:Sora,sans-serif}
+.logo small{font:500 12px "Plus Jakarta Sans",sans-serif;color:var(--mut)}
+.links{display:flex;gap:clamp(14px,2.4vw,30px);list-style:none;margin:0;padding:0;font-size:15px;font-weight:600}
+.links a{color:var(--mut);transition:color .2s;padding:6px 0}.links a:hover{color:var(--ink)}
+.links a.on{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tbtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--solid);display:grid;place-items:center;cursor:pointer}
+.nav .btn{min-height:44px;padding:0 18px;font-size:14px}
+.mbtn{display:none}
+@media(max-width:900px){.links,.nav .btn{display:none}.mbtn{display:grid}
+ .nav.open .links{display:flex;flex-direction:column;position:absolute;top:72px;left:12px;right:12px;padding:12px 18px;background:var(--solid);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+ .nav.open .links a{display:block;padding:12px 0;font-size:17px}}
+</style>
+<nav class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#inicio"><b>CV</b><span>Celso Varela<small>Full Stack Developer</small></span></a>
+  <ul class="links" id="links"><li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#percurso">Percurso</a></li><li><a href="#contacto">Contacto</a></li></ul>
+  <button class="tbtn" id="tema" type="button" aria-label="Mudar para modo escuro"></button>
+  <a class="btn p" href="#contacto">Contratar <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <button class="tbtn mbtn" id="mbtn" type="button" aria-label="Abrir menu" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></nav>
+
+<style>
+.hero{min-height:100svh;display:flex;align-items:center;padding-top:110px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,5vw,70px);align-items:center;width:100%}
+.av{color:var(--mut)}.av::before{content:"";width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(34,197,94,0)}}
+.hi{font:600 clamp(22px,2.6vw,30px) Sora,sans-serif;color:var(--mut);margin:26px 0 6px}
+.hero h1{font-size:clamp(52px,7.4vw,96px);font-weight:800;letter-spacing:-.04em;line-height:.98}
+.role{font:700 clamp(22px,2.6vw,32px) Sora,sans-serif;margin:16px 0 18px;min-height:1.3em}
+.role .gt{filter:drop-shadow(0 4px 14px color-mix(in srgb,var(--blue) 35%,transparent))}
+.role .cur{display:inline-block;width:3px;height:1em;background:var(--violet);margin-left:4px;vertical-align:-.12em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p.lead{font-size:17px;color:var(--mut);max-width:52ch;margin:0 0 22px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.tags span{font-size:13px;font-weight:700;color:#fff;padding:6px 14px;border-radius:999px;background:var(--c);box-shadow:0 6px 16px color-mix(in srgb,var(--c) 35%,transparent)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.art{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
+.ring{position:absolute;inset:12%;border-radius:50%;padding:7px;background:conic-gradient(from 200deg,var(--blue),var(--violet),var(--pink),var(--blue));box-shadow:0 30px 70px color-mix(in srgb,var(--violet) 30%,transparent);animation:spin 18s linear infinite}
+.ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:6px solid var(--bg);display:block;animation:spin 18s linear infinite reverse}
+@keyframes spin{to{transform:rotate(1turn)}}
+.fl{position:absolute;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.code{top:0;right:-4%;width:max-content;max-width:96%;white-space:nowrap;padding:14px 16px;font:500 12px/1.65 "JetBrains Mono",monospace;animation-delay:-2s}
+.code .dots{display:flex;gap:6px;margin-bottom:10px}.code .dots i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.code .dots i:nth-child(2){background:#febc2e}.code .dots i:nth-child(3){background:#28c840}
+.code .k{color:var(--violet)}.code .s{color:#16a34a}.code .p{color:var(--pink)}.code .m{color:var(--mut)}
+:root[data-theme=dark] .code .s{color:#4ade80}
+.stat1{left:0;bottom:6%;padding:14px 20px;text-align:center;animation-delay:-1s}
+.stat2{right:2%;bottom:12%;padding:14px 20px;text-align:center;animation-delay:-4s}
+.stat1 b,.stat2 b{display:block;font:800 30px/1 Sora,sans-serif}
+.stat1 small,.stat2 small{font-size:12.5px;color:var(--mut);font-weight:600}
+.dot{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;background:var(--c);box-shadow:0 10px 22px color-mix(in srgb,var(--c) 40%,transparent)}
+.d1{left:14%;top:12%;animation-delay:-3s}.d2{left:4%;top:50%;animation-delay:-5s;border-radius:50%}.d3{right:10%;top:52%;animation-delay:-2.5s}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{max-width:min(360px,88vw);order:-1}.hero{padding-top:96px}}
+@media(max-width:480px){.code{font-size:10px;right:-2%;padding:10px 12px}.stat1,.stat2{padding:10px 14px}.stat1 b,.stat2 b{font-size:24px}}
+</style>
+<header class="hero" id="inicio"><div class="wrap">
+  <div>
+    <span class="pill av">Disponível para projetos freelance</span>
+    <p class="hi">Olá, eu sou o</p>
+    <h1>Celso<br>Varela</h1>
+    <p class="role">Sou <span class="gt" id="typed">Full Stack Developer</span><span class="cur" aria-hidden="true"></span></p>
+    <p class="lead">Desenvolvo sistemas web completos, simples, seguros e prontos para produção. Backend em Java e Spring Boot, frontend em Angular, com seis anos de experiência no terreno antes do código.</p>
+    <div class="tags" id="htags"></div>
+    <div class="cta"><a class="btn p" href="#projetos">Ver projetos <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn o" href="#contacto">Vamos falar <svg class="ic" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></a></div>
+  </div>
+  <div class="art" aria-hidden="true">
+    <div class="ring"><img src="foto.jpg" alt=""></div>
+    <div class="fl glass code"><div class="dots"><i></i><i></i><i></i></div><span class="k">const</span> celso = {<br>&nbsp;&nbsp;stack: [<span class="s">"Java"</span>, <span class="s">"Spring"</span>, <span class="s">"Angular"</span>],<br>&nbsp;&nbsp;local: <span class="s">"Praia, CV"</span>,<br>&nbsp;&nbsp;foco: <span class="p">"produção"</span><br>}; <span class="m">// pronto ✓</span></div>
+    <div class="fl dot d1" style="--c:var(--violet)"><svg class="ic" viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></div>
+    <div class="fl dot d2" style="--c:var(--pink)"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div>
+    <div class="fl dot d3" style="--c:#0ea5a4"><svg class="ic" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg></div>
+    <div class="fl glass stat1"><b class="gt">5+</b><small>Projetos para clientes</small></div>
+    <div class="fl glass stat2"><b class="gt">6</b><small>Anos no terreno</small></div>
+  </div>
+</div></header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.ph{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/4.4;box-shadow:var(--shadow)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph .badge{position:absolute;left:18px;bottom:18px;display:flex;align-items:center;gap:12px;padding:12px 16px}
+.ph .badge .dot{width:40px;height:40px;border-radius:12px}
+.ph .badge b{display:block;font:700 15px Sora,sans-serif}.ph .badge small{color:var(--mut);font-size:12.5px}
+.about h3{font-size:clamp(26px,3vw,36px);margin-bottom:16px}
+.about p{color:var(--mut);margin:0 0 14px}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.sk{padding:16px 18px}
+.sk b{display:flex;align-items:center;gap:8px;font:700 15px Sora,sans-serif;margin-bottom:8px}
+.sk b::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--c)}
+.sk p{margin:0;font-size:14px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(48px,6vw,80px)}
+.num{padding:24px 18px;text-align:center}
+.num .dot{margin:0 auto 14px;width:52px;height:52px}
+.num b{display:block;font:800 clamp(32px,3.6vw,44px)/1 Sora,sans-serif}
+.num span{display:block;color:var(--mut);font-size:14px;margin-top:8px}
+@media(max-width:900px){.about{grid-template-columns:minmax(0,1fr)}.ph{max-width:440px;aspect-ratio:1}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.skills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="sobre"><div class="wrap">
+  <div class="head"><span class="pill c">Sobre mim</span><h2>Conheça <span class="gt">o meu percurso</span></h2><p>Um programador que conhece por dentro os processos que os sistemas têm de servir.</p></div>
+  <div class="about">
+    <div class="ph"><img src="foto.jpg" alt="Fotografia de Celso Varela" loading="lazy"><div class="glass badge"><div class="dot" style="--c:var(--blue)"><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>Praia, Cabo Verde</b><small>Presencial e remoto</small></div></div></div>
+    <div>
+      <h3>Sou o Celso, <span class="gt">Full Stack Developer</span></h3>
+      <p>Passei seis anos como agente da Polícia Nacional na Boavista: fronteira, videovigilância e patrulha. Hoje desenvolvo o software que a polícia usa todos os dias, na Divisão de TI.</p>
+      <p>Foi assim que desenvolvi, por iniciativa própria, módulos do SIGOIC que estão em produção. Em paralelo, faço plataformas web, sistemas de gestão e websites para clientes, da análise à publicação.</p>
+      <div class="skills" id="skills"></div>
+    </div>
+  </div>
+  <div class="nums" id="nums"></div>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sv{padding:28px 26px;transition:transform .35s,box-shadow .35s}
+.sv:hover{transform:translateY(-6px);box-shadow:0 26px 60px color-mix(in srgb,var(--violet) 22%,transparent)}
+.sv .dot{width:54px;height:54px;border-radius:16px;margin-bottom:20px}
+.sv h3{font-size:21px;margin-bottom:10px}
+.sv p{color:var(--mut);font-size:15px;margin:0 0 16px}
+.sv ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:14px;font-weight:600}
+.sv li{display:flex;gap:8px;align-items:center}
+.sv li svg{width:18px;height:18px;color:var(--c)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
+.st{padding:22px}
+.st em{font:800 13px Sora,sans-serif;font-style:normal}
+.st h3{font-size:18px;margin:8px 0 6px}.st p{margin:0;color:var(--mut);font-size:14px}
+@media(max-width:900px){.svc{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="servicos"><div class="wrap">
+  <div class="head"><span class="pill c">Serviços</span><h2>O que <span class="gt">ofereço</span></h2><p>Sistemas que funcionam no mundo real, do levantamento de requisitos à produção.</p></div>
+  <div class="svc" id="svc"></div>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<style>
+.filt{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:-24px 0 36px}
+.filt button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--solid);font-weight:700;font-size:14px;cursor:pointer;color:var(--mut)}
+.filt button[aria-pressed=true]{background:var(--grad);color:#fff;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.pj{display:flex;flex-direction:column;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.pj:hover{transform:translateY(-6px)}
+.pj[hidden]{display:none}
+.cov{position:relative;aspect-ratio:16/10.5;overflow:hidden;background:var(--b);border-bottom:1px solid var(--line)}
+.cov button{all:unset;position:absolute;inset:0;cursor:zoom-in}
+.cov button:focus-visible{outline:3px solid #fff;outline-offset:-6px}
+.cov img{position:absolute;left:7%;top:9%;width:86%;border-radius:8px 8px 0 0;box-shadow:0 -6px 30px rgba(0,0,0,.25);transition:transform .5s}
+.pj:hover .cov img{transform:translateY(-8px) scale(1.02)}
+.cov .n{position:absolute;right:12px;top:12px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(10,12,30,.72);color:#fff}
+.mock{position:absolute;left:9%;right:9%;top:12%;bottom:-6%;background:#fff;color:#12142a;border-radius:10px 10px 0 0;padding:14px;font-size:12px;box-shadow:0 -6px 30px rgba(0,0,0,.2)}
+.mock .bar{display:flex;gap:5px;margin-bottom:12px}.mock .bar i{width:8px;height:8px;border-radius:50%;background:#ddd}.mock .bar i:first-child{background:#e2468f}
+.mock .ln{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #f0f0f5}
+.mock .ln b{flex:1;font-weight:600}.mock .ln u{flex:1.1;height:6px;border-radius:3px;background:#eef0f6;position:relative;overflow:hidden;text-decoration:none}
+.mock .ln u s{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#3b6cf6,#e2468f);border-radius:3px}
+.mock .ln em{font-style:normal;font-weight:700;font-size:11px;color:#8b5cf6}
+.lock{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:12px;color:#fff;text-align:center}
+.lock .dot{width:64px;height:64px;border-radius:20px;background:rgba(255,255,255,.18);box-shadow:none}
+.lock b{font:800 20px Sora,sans-serif}
+.pj .bd{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.pj .meta{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:var(--violet);margin-bottom:6px}
+.pj .meta span:last-child{color:var(--mut);font-weight:600}
+.pj h3{font-size:20px;margin-bottom:8px}
+.pj p{color:var(--mut);font-size:14.5px;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.chips span{font-size:12px;font-weight:700;padding:4px 10px;border-radius:6px;background:var(--bg2);color:var(--mut)}
+.acts{margin-top:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--line)}
+.acts .btn{min-height:44px;padding:0 16px;font-size:14px;border-radius:10px}
+.acts .btn .ic{width:17px;height:17px}
+.acts small{color:var(--mut);font-weight:600;display:inline-flex;align-items:center;gap:6px;margin-left:auto}
+.acts small svg{width:15px;height:15px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projetos"><div class="wrap">
+  <div class="head"><span class="pill c">Portfólio</span><h2>Projetos <span class="gt">em destaque</span></h2><p>Os projetos com capturas mostram ecrãs reais: clique para ver a galeria. Os restantes usam esboços com dados fictícios.</p></div>
+  <div class="filt" id="filt" role="group" aria-label="Filtrar projetos"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.tl{position:relative;max-width:880px;margin:0 auto;padding-left:34px}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--grad)}
+.ti{position:relative;padding:22px 24px;margin-bottom:18px}
+.ti::before{content:"";position:absolute;left:-32px;top:28px;width:15px;height:15px;border-radius:50%;background:var(--solid);border:3px solid var(--violet)}
+.ti .y{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--blue) 12%,transparent);color:var(--blue);margin-bottom:8px}
+.ti h3{font-size:20px}.ti h4{margin:4px 0 8px;font-size:14px;color:var(--mut);font-weight:600}
+.ti p{margin:0;color:var(--mut);font-size:15px}
+</style>
+<section id="percurso"><div class="wrap">
+  <div class="head"><span class="pill c">Percurso</span><h2>Experiência e <span class="gt">formação</span></h2><p>Do design gráfico à polícia, e da polícia ao código em produção.</p></div>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:stretch}
+.cbox{padding:clamp(26px,4vw,40px)}
+.cbox h3{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+.cbox p{color:var(--mut);margin:0 0 24px}
+.cl{display:grid;gap:12px}
+.ci{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:var(--solid);border:1px solid var(--line)}
+.ci .dot{width:44px;height:44px;border-radius:12px}
+.ci small{display:block;color:var(--mut);font-size:12.5px;font-weight:600}
+.ci b{font-weight:700;overflow-wrap:anywhere}
+.cbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.cmsg{min-height:1.5em;margin:12px 0 0!important;font-size:14px;font-weight:700;color:var(--violet)!important}
+.cta2{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:var(--grad);color:#fff;border:0}
+.cta2 h3{font-size:clamp(28px,3.4vw,42px);margin-bottom:12px}
+.cta2 p{color:rgba(255,255,255,.88);max-width:40ch}
+.cta2 .btn{background:#fff;color:#12142a}
+@media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr)}}
+footer{padding:40px 0 30px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:18px;font-weight:600}footer nav a:hover{color:var(--ink)}
+.up{position:fixed;right:18px;bottom:18px;z-index:40;width:48px;height:48px;border-radius:50%;border:0;background:var(--grad);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);opacity:0;transform:translateY(16px);pointer-events:none;transition:.3s}
+.up.on{opacity:1;transform:none;pointer-events:auto}
+</style>
+<section id="contacto"><div class="wrap">
+  <div class="head"><span class="pill c">Contacto</span><h2>Vamos <span class="gt">trabalhar juntos</span></h2><p>Tem um sistema para construir? Fale comigo por e-mail, telefone ou WhatsApp.</p></div>
+  <div class="ct">
+    <div class="glass cbox">
+      <h3>Informações de contacto</h3>
+      <p>Escolha o canal que preferir.</p>
+      <div class="cl">
+        <div class="ci"><div class="dot" style="--c:var(--blue)"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><div><small>E-mail</small><b id="mail">varellacellso255@gmail.com</b></div></div>
+        <div class="ci"><div class="dot" style="--c:var(--pink)"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><div><small>Telefone e WhatsApp</small><b>(+238) 972 97 94</b></div></div>
+        <div class="ci"><div class="dot" style="--c:#0ea5a4"><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><small>Localização</small><b>Praia, Cabo Verde</b></div></div>
+      </div>
+      <div class="cbtns"><a class="btn p" href="mailto:varellacellso255@gmail.com">Enviar e-mail</a><button class="btn o" id="copy" type="button">Copiar e-mail</button><a class="btn o" href="https://wa.me/2389729794" target="_blank" rel="noopener">WhatsApp</a></div>
+      <p class="cmsg" id="cmsg" role="status" aria-live="polite"></p>
+    </div>
+    <div class="glass cbox cta2">
+      <h3>Tem um projeto em mente?</h3>
+      <p>Do levantamento de requisitos à publicação, construo sistemas web completos e prontos para produção.</p>
+      <a class="btn" href="https://github.com/varellacellso" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg> Ver GitHub</a>
+    </div>
+  </div>
+</div></section>
+<footer><div class="wrap">
+  <span>© 2026 Celso Patrick Ribeiro Varela · Praia, Cabo Verde</span>
+  <nav><a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#contacto">Contacto</a><a href="https://github.com/varellacellso" target="_blank" rel="noopener">GitHub ↗</a></nav>
+</div></footer>
+<button class="up" id="up" type="button" aria-label="Voltar ao topo"><svg class="ic" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+<style>
+#gal{width:min(1200px,96vw);max-width:none;max-height:94vh;padding:0;border:1px solid var(--line);border-radius:18px;background:var(--solid);color:var(--ink);overflow:hidden;box-shadow:var(--shadow)}
+#gal::backdrop{background:rgba(10,12,30,.7);backdrop-filter:blur(6px)}
+#gal header{display:flex;align-items:center;gap:8px;padding:12px 12px 12px 20px;border-bottom:1px solid var(--line)}
+#gal h3{font-size:clamp(18px,2.2vw,24px);margin-right:auto}
+#gal header button{width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:var(--bg2);font-weight:700;font-size:18px;cursor:pointer}
+#gal header button:hover{background:var(--grad);color:#fff;border-color:transparent}
+#gtrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+#gtrack::-webkit-scrollbar{display:none}
+#gtrack figure{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:start}
+#gtrack img{display:block;width:100%;max-height:calc(94vh - 120px);object-fit:contain;background:#0b0d1a}
+#gtrack figcaption{padding:12px 20px 16px;font-size:14px;font-weight:600;color:var(--mut)}
+</style>
+<dialog id="gal" aria-labelledby="gtit">
+  <header><h3 id="gtit">Ecrãs</h3><button id="gprev" type="button" aria-label="Ecrã anterior">←</button><button id="gnext" type="button" aria-label="Ecrã seguinte">→</button><button id="gclose" type="button" aria-label="Fechar">✕</button></header>
+  <div id="gtrack"></div>
+</dialog>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const I={
+ code:'<path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/>',
+ layout:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/>',
+ db:'<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/>',
+ check:'<path d="M5 12l5 5 9-10"/>',
+ brief:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/>',
+ users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/>',
+ shield:'<path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/>',
+ stack:'<path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/>',
+ lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+ ext:'<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
+ img:'<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>',
+ sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+ moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>'
+};
+const ic=n=>`<svg class="ic" viewBox="0 0 24 24">${I[n]}</svg>`;
+
+/* topo */
+$("htags").innerHTML=[["Java","#c2570c"],["Spring Boot","#15803d"],["Angular","#c8102e"],["TypeScript","#2f74c0"],["PostgreSQL","#336791"],["Docker","#1878c8"]].map(([t,c])=>`<span style="--c:${c}">${t}</span>`).join("");
+const roles=["Full Stack Developer","Backend em Java e Spring","Frontend em Angular"],ty=$("typed");
+if(!reduce){let r=0,k=roles[0].length,del=true;const step=()=>{if(del){k--;if(k<=0){del=false;r=(r+1)%roles.length}}else{k++;if(k>=roles[r].length){del=true;ty.textContent=roles[r];setTimeout(step,2200);return}}ty.textContent=roles[r].slice(0,k);setTimeout(step,del?40:80)};setTimeout(step,2600)}
+
+/* sobre */
+$("skills").innerHTML=[["Backend","Java 21, Spring Boot, Spring Security, JWT, Flyway","var(--blue)"],["Frontend","Angular 21, React, Astro, TypeScript, Tailwind","var(--pink)"],["Dados","PostgreSQL, modelação, relatórios em PDF","#0ea5a4"],["Entrega","Docker, GitHub Actions, Playwright, PWA","var(--violet)"]].map(([t,d,c])=>`<div class="glass sk" style="--c:${c}"><b>${t}</b><p>${d}</p></div>`).join("");
+$("nums").innerHTML=[[5,"+","Projetos para clientes","brief","var(--blue)"],[3,"","Módulos do SIGOIC","shield","var(--pink)"],[6,"","Anos como agente no terreno","users","#0ea5a4"],[10,"+","Tecnologias em uso","stack","var(--violet)"]].map(([n,s,t,i,c])=>`<div class="glass num"><div class="dot" style="--c:${c}">${ic(i)}</div><b class="gt" data-n="${n}" data-s="${s}">${n}${s}</b><span>${t}</span></div>`).join("");
+
+/* serviços */
+$("svc").innerHTML=[
+ ["Backend e APIs","APIs REST seguras em Java e Spring Boot, prontas para crescer.",["Autenticação JWT e OAuth2","PostgreSQL e migrações com Flyway","Testes automáticos"],"code","var(--blue)"],
+ ["Frontend e PWA","Interfaces em Angular e React, rápidas, responsivas e acessíveis.",["Angular, React e Astro","Modo offline quando é preciso","Design responsivo"],"layout","var(--pink)"],
+ ["Sistemas de gestão","Do levantamento de requisitos à produção, com quem vai usar o sistema.",["Perfis de acesso e auditoria","Relatórios em PDF","Docker e CI/CD"],"db","#0ea5a4"]
+].map(([t,d,l,i,c])=>`<div class="glass sv" style="--c:${c}"><div class="dot">${ic(i)}</div><h3>${t}</h3><p>${d}</p><ul>${l.map(x=>`<li>${ic("check")}${x}</li>`).join("")}</ul></div>`).join("");
+$("steps").innerHTML=[["Levantamento","Ouço quem vai usar o sistema e transformo necessidades em requisitos."],["Modelação","Desenho a arquitetura, os dados e as APIs antes do código."],["Desenvolvimento","Spring Boot e Angular, com testes automáticos."],["Produção","Docker, CI/CD, documentação e apoio aos testes de aceitação."]].map(([t,d],k)=>`<div class="glass st"><em class="gt">Passo ${k+1}</em><h3>${t}</h3><p>${d}</p></div>`).join("");
+
+/* projetos */
+const pj=[
+ {t:"Plataforma Web de Auditorias",k:"Sistemas",y:"2026",d:"Auditorias no terreno com modo offline, 5 perfis, relatório técnico em PDF e notificações por WhatsApp.",c:["Java 21","Spring Boot","Angular","Playwright"],u:"https://besafeauditorias.netlify.app/",
+  bg:"linear-gradient(140deg,#3b6cf6,#8b5cf6)",m:["Auditoria · exemplo",[["Receção",92,"C"],["Cozinha",64,"NC"],["Armazém",81,"C"]]]},
+ {t:"Sistema de Gestão Clínica",k:"Sistemas",y:"2025",d:"Pacientes, agenda, prontuários, pagamentos e relatórios clínicos gerados com Google Gemini.",c:["Spring Boot 3.5","Angular 21","PostgreSQL","Gemini"],
+  bg:"linear-gradient(140deg,#8b5cf6,#e2468f)",m:["Agenda de hoje",[["09:00 Sessão",100,"Feito"],["10:30 Avaliação",55,"Agend."],["14:00 Nutrição",30,"Agend."]]]},
+ {t:"Assessoria Migratória",k:"Websites",y:"2026",d:"Simulador de visto em 3 passos, marcações online sem sobreposição e painel de administração.",c:["Angular 21","SSR","Tailwind","Leaflet"],
+  bg:"linear-gradient(140deg,#e2468f,#f59e0b)",s:[["assessoria-1","Página inicial"],["assessoria-2","Simulador de visto em 3 passos"],["assessoria-3","Marcação de consultas online"],["assessoria-m","Versão telemóvel"]]},
+ {t:"Agência de Viagens",k:"Websites",y:"2026",d:"Site em 3 línguas com globo 3D interativo, mapa das ilhas de Cabo Verde e pedidos de orçamento.",c:["Astro","React","Three.js","Tailwind"],
+  bg:"linear-gradient(140deg,#0ea5a4,#3b6cf6)",s:[["viagens-1","Página inicial"],["viagens-2","Globo 3D interativo com rotas"],["viagens-3","Mapa das ilhas de Cabo Verde"],["viagens-m","Versão telemóvel"]]},
+ {t:"StadiumLED",k:"PWA",y:"2026",d:"Placar para ecrã LED de estádio: cronómetro oficial, compensação e equipas, a funcionar offline.",c:["Angular 21","PWA","Tailwind"],
+  bg:"linear-gradient(140deg,#16a34a,#0ea5a4)",s:[["stadium-1","Consola do operador com placar"],["stadium-3","Animação de golo no telão"],["stadium-2","Seleção de equipas e clubes"]]},
+ {t:"SIGOIC",k:"Sistemas",y:"2025",d:"Módulos do sistema da Polícia Nacional em produção: turnos, ficha de detido, celas e infrações rodoviárias.",c:["Java","Spring Boot","Angular","Docker"],
+  bg:"linear-gradient(140deg,#12142a,#3b3f7a)",lock:true}
+];
+const cov=(p,i)=>p.s?`<img src="capturas/${esc(p.s[0][0])}.webp" alt="" loading="lazy" decoding="async"><span class="n">${p.s.length} ecrãs</span><button type="button" data-g="${i}" aria-label="Ver ecrãs de ${esc(p.t)}"></button>`
+ :p.lock?`<div class="lock"><div class="dot">${ic("lock")}</div><b>Sistema interno</b></div>`
+ :`<div class="mock" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><b style="font-size:13px">${esc(p.m[0])}</b>${p.m[1].map(r=>`<div class="ln"><b>${esc(r[0])}</b><u><s style="width:${r[1]}%"></s></u><em>${esc(r[2])}</em></div>`).join("")}</div>`;
+$("grid").innerHTML=pj.map((p,i)=>`<article class="glass pj" data-k="${esc(p.k)}">
+ <div class="cov" style="--b:${p.bg}">${cov(p,i)}</div>
+ <div class="bd"><div class="meta"><span>${esc(p.k)}</span><span>${esc(p.y)}</span></div>
+ <h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="chips">${p.c.map(x=>`<span>${esc(x)}</span>`).join("")}</div>
+ <div class="acts">${p.s?`<button class="btn p" type="button" data-g="${i}">${ic("img")} Ver ecrãs</button>`:""}${p.u?`<a class="btn o" href="${esc(p.u)}" target="_blank" rel="noopener">${ic("ext")} Ver site</a>`:""}<small>${ic("lock")}${p.lock?"Código interno":"Código privado"}</small></div></div></article>`).join("");
+$("filt").innerHTML=["Todos","Websites","Sistemas","PWA"].map((c,k)=>`<button type="button" aria-pressed="${k===0}" data-c="${c}">${c}</button>`).join("");
+$("filt").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("filt").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));document.querySelectorAll(".pj").forEach(a=>a.hidden=b.dataset.c!=="Todos"&&a.dataset.k!==b.dataset.c)});
+
+/* galeria */
+const dlg=$("gal"),track=$("gtrack");let gi=0,gn=0;
+const gshow=k=>{gi=Math.max(0,Math.min(gn-1,k));track.children[gi]?.scrollIntoView({behavior:reduce?"auto":"smooth",inline:"start",block:"nearest"})};
+$("grid").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;const p=pj[+b.dataset.g];gn=p.s.length;$("gtit").textContent=p.t;
+ track.innerHTML=p.s.map(([f,c],k)=>`<figure><img src="capturas/${esc(f)}.webp" alt="${esc(p.t)}: ${esc(c)}" decoding="async"><figcaption>${esc(c)} · ${k+1}/${gn}</figcaption></figure>`).join("");
+ dlg._from=b;dlg.showModal();track.scrollLeft=0;gi=0});
+$("gprev").addEventListener("click",()=>gshow(gi-1));$("gnext").addEventListener("click",()=>gshow(gi+1));$("gclose").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();gshow(gi+1)}if(e.key==="ArrowLeft"){e.preventDefault();gshow(gi-1)}});
+dlg.addEventListener("close",()=>{track.innerHTML="";dlg._from?.focus()});
+const gio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)gi=[...track.children].indexOf(e.target)}),{root:track,threshold:.6});
+const gmo=new MutationObserver(()=>[...track.children].forEach(c=>gio.observe(c)));gmo.observe(track,{childList:true});
+
+/* percurso */
+$("tl").innerHTML=[
+ ["05/2025 — atual","Full Stack Developer","Polícia Nacional de Cabo Verde · Divisão de TI","SIGOIC em produção: gestão de turnos com rotação automática, ficha de detido e gestão de celas, infrações rodoviárias, dashboards e CI/CD."],
+ ["2025 — atual","Desenvolvedor freelance","Projetos para clientes","Plataformas web, sistemas de gestão e websites, da análise à publicação."],
+ ["10/2024 — atual","Técnico de Sistemas e Bases de Dados","Labanta Academia · TECHPARK · Nível 4","Administração de sistemas, redes, segurança e bases de dados."],
+ ["06/2018 — 09/2024","Agente da Polícia Nacional","Ilha da Boavista","Controlo de fronteira, operador de videovigilância e patrulhamento."],
+ ["2014 — 2018","Designer gráfico","Gráfica da Praia · Printer Center","Paginação, preparação para impressão e artes para estampagem têxtil."]
+].map(([y,t,o,d])=>`<div class="glass ti"><span class="y">${y}</span><h3>${t}</h3><h4>${o}</h4><p>${d}</p></div>`).join("");
+
+/* contacto */
+$("copy").addEventListener("click",async()=>{const m=$("mail").textContent;try{await navigator.clipboard.writeText(m);$("cmsg").textContent="E-mail copiado."}catch(e){const r=document.createRange();r.selectNodeContents($("mail"));const s=getSelection();s.removeAllRanges();s.addRange(r);$("cmsg").textContent="Não deu para copiar automaticamente: o e-mail ficou selecionado, use Ctrl+C."}});
+
+/* tema */
+const root=document.documentElement,tb=$("tema");
+const isDark=()=>root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
+const paint=()=>{const d=isDark();tb.innerHTML=ic(d?"sun":"moon");tb.setAttribute("aria-label",d?"Mudar para modo claro":"Mudar para modo escuro")};
+tb.addEventListener("click",()=>{const t=isDark()?"light":"dark";root.dataset.theme=t;try{localStorage.setItem("cv-tema",t)}catch(e){}});
+const tmo=new MutationObserver(paint);tmo.observe(root,{attributes:true,attributeFilter:["data-theme"]});paint();
+
+/* menu telemóvel */
+const nav=$("nav"),mb=$("mbtn");
+mb.addEventListener("click",()=>{const o=nav.classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.setAttribute("aria-label",o?"Fechar menu":"Abrir menu")});
+$("links").addEventListener("click",e=>{if(e.target.closest("a")){nav.classList.remove("open");mb.setAttribute("aria-expanded",false)}});
+
+/* contadores */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);if(reduce)return;const n=+e.target.dataset.n,s=e.target.dataset.s;let i=0;const st=()=>{i++;e.target.textContent=i+s;if(i<n)setTimeout(st,Math.max(40,700/n))};st()}),{threshold:.6});
+document.querySelectorAll("[data-n]").forEach(n=>cio.observe(n));
+
+/* scroll: nav, link ativo, botão topo */
+const secs=[...document.querySelectorAll("header[id],section[id]")],lk=[...$("links").querySelectorAll("a")],up=$("up");
+let tick=false;
+const frame=()=>{tick=false;const y=scrollY;nav.classList.toggle("sc",y>20);up.classList.toggle("on",y>innerHeight);
+ let cur=secs[0].id;for(const s of secs)if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id;
+ lk.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+cur))};
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(frame)}},{passive:true});frame();
+up.addEventListener("click",()=>scrollTo({top:0,behavior:reduce?"auto":"smooth"}));
+}
+</script>
+</body>
+</html>
