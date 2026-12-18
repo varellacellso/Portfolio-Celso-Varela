@@ -11,7 +11,7 @@ Página única em HTML, CSS e JavaScript, sem dependências nem passo de build.
 | `index.html` | Portfólio atual: design claro com gradientes, modo escuro, projetos com galeria de ecrãs |
 | `foto.jpg` | Fotografia de perfil |
 | `capturas/` | Capturas reais dos projetos (WebP) |
-| `thumb-empresas.png` | Imagem de pré-visualização para partilha (Open Graph) |
+| `thumb-crio.jpg` | Imagem de pré-visualização para partilha (Open Graph) |
 | `versao-laranja.html`, `thumb-laranja.png` | Versão anterior do design, guardada como referência |
 
 **Online:** https://varellacellso.github.io/Portfolio-Celso-Varela/
