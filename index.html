@@ -79,7 +79,7 @@ section{position:relative;padding-block:clamp(72px,9vw,120px)}
 </style>
 <nav class="nav" id="nav"><div class="wrap">
   <a class="logo" href="#inicio"><b>CV</b><span>Celso Varela<small>Sites e sistemas</small></span></a>
-  <ul class="links" id="links"><li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#percurso">Percurso</a></li><li><a href="#contacto">Contacto</a></li></ul>
+  <ul class="links" id="links"><li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#competencias">Skills</a></li><li><a href="#percurso">Percurso</a></li><li><a href="#contacto">Contacto</a></li></ul>
   <button class="tbtn" id="tema" type="button" aria-label="Mudar para modo escuro"></button>
   <a class="btn p" href="https://wa.me/2389729794?text=Ol%C3%A1%20Celso%2C%20vi%20o%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   <button class="tbtn mbtn" id="mbtn" type="button" aria-label="Abrir menu" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -125,8 +125,8 @@ section{position:relative;padding-block:clamp(72px,9vw,120px)}
     <p class="hi">Olá, eu sou o Celso Varela</p>
     <h1>Crio <span class="gt">sites e sistemas</span> para empresas</h1>
     <p class="lead">Ajudo negócios a trocar o papel e o Excel por um sistema simples, que funciona no computador e no telemóvel.</p>
-    <p class="for">Já fiz projetos para:</p>
-    <div class="tags" id="htags"></div>
+    <p class="for">Já fiz projetos para clínicas, agências de viagens, assessoria migratória, auditorias e estádios.</p>
+    <a class="hsk" href="#competencias"><em>Ver todas →</em><b>Full Stack Developer</b><span class="hl" id="htags"></span></a>
     <div class="cta"><a class="btn p" href="https://wa.me/2389729794?text=Ol%C3%A1%20Celso%2C%20vi%20o%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento <svg class="ic" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></a><a class="btn o" href="#projetos">Ver projetos <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
   <div class="art" aria-hidden="true">
@@ -243,6 +243,12 @@ section{position:relative;padding-block:clamp(72px,9vw,120px)}
   <div class="grid" id="grid"></div>
 </div></section>
 
+<section id="competencias"><div class="wrap">
+  <div class="head"><span class="pill c">Skills</span><h2>O que <span class="gt">sei fazer</span></h2><p>Cada cartão diz primeiro para que serve e depois as tecnologias que uso.</p></div>
+  <div class="skg" id="skg"></div>
+  <div class="glass tpj"><h3>Tecnologias por projeto</h3><ul id="tproj"></ul><a class="btn o" href="https://github.com/varellacellso" target="_blank" rel="noopener">Ver GitHub</a></div>
+</div></section>
+
 <style>
 .tl{position:relative;max-width:880px;margin:0 auto;padding-left:34px}
 .tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--grad)}
@@ -258,26 +264,34 @@ section{position:relative;padding-block:clamp(72px,9vw,120px)}
 </div></section>
 
 <style>
-.tec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
-.tec .skills{margin:0}.tec .cbox ul{list-style:none;margin:14px 0 20px;padding:0;display:grid;gap:12px;font-size:14px}
-.tec li b{display:block}.tec li span{color:var(--mut)}
-@media(max-width:900px){.tec{grid-template-columns:minmax(0,1fr)}}
+.nav .logo span,.nav .btn{white-space:nowrap}
+@media(min-width:901px) and (max-width:1120px){.nav .btn .ic,.nav .logo small{display:none}.nav .btn{padding:0 14px;font-size:14px}.nav .links{gap:clamp(10px,1.5vw,18px);font-size:14px}.nav .links a{font-size:14px}}
+.skg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.skc{padding:24px;display:flex;flex-direction:column}.skc .top{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.skc .dot{width:46px;height:46px;border-radius:14px;flex:none}.skc h3{font-size:19px;line-height:1.2}
+.skc small{display:block;font:600 13px "Plus Jakarta Sans",sans-serif;color:var(--mut);margin-top:3px}
+.skc p{color:var(--mut);font-size:15px;margin:0 0 16px}
+.skc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.skc li{font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 35%,transparent);background:color-mix(in srgb,var(--c) 11%,transparent)}
+.tpj{margin-top:20px;padding:26px 24px}.tpj h3{font-size:20px}
+.tpj ul{list-style:none;margin:16px 0 22px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 24px;font-size:14px}
+.tpj li b{display:block}.tpj li span{color:var(--mut)}
+@media(max-width:1000px){.skg,.tpj ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.skg,.tpj ul{grid-template-columns:minmax(0,1fr)}}
 .hero h1{font-size:clamp(40px,5.4vw,72px);line-height:1.04;margin-bottom:20px;text-wrap:balance}
-.for{margin:22px 0 10px;font-size:14px;font-weight:700;color:var(--mut)}.for+.tags{margin-top:0}
+.for{margin:0 0 20px;font-size:15px;font-weight:600;color:var(--mut);max-width:52ch}
+@media(min-width:901px) and (max-height:820px){.hero{padding-top:84px;padding-bottom:16px}.hero .hi{margin:12px 0 4px;font-size:20px}.hero h1{font-size:clamp(38px,4vw,54px);margin-bottom:12px}.hero .lead{font-size:16px;margin-bottom:12px}.hero .for{margin-bottom:14px;font-size:14px}.hero .hsk{margin-bottom:16px;padding:11px 14px}}
+.hsk{display:block;max-width:540px;margin:0 0 24px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);transition:border-color .2s}
+.hsk:hover{border-color:var(--violet)}.hsk b{font:700 14px Sora,sans-serif}
+.hsk em{float:right;font-style:normal;font-weight:700;font-size:13px;color:var(--violet)}
+.hl{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;clear:both}
+.hl i{font-style:normal;font-size:13px;font-weight:600;padding:4px 10px;border-radius:8px;border:1px solid var(--line);background:var(--solid)}
 @media(max-width:900px){.hero .wrap>.art{order:1}.hero .wrap>div:first-child{order:0}.hero .art{margin-top:56px}.hero .ex{top:-38px}}
 @media(max-width:480px){.hero .cta{flex-direction:column;align-items:stretch}.hero .cta .btn{width:100%;flex:none;white-space:nowrap}}
 .ex,.hero .ex{font:600 13px/1.4 "Plus Jakarta Sans",sans-serif}
 .ex b{display:block;font:700 14px Sora,sans-serif;margin-bottom:6px}.ex>span{display:block;padding:2px 0}
 .ex>span::before{content:"✓";color:#16a34a;font-weight:800;margin-right:8px}
 </style>
-<section id="tecnico"><div class="wrap">
-  <div class="head"><span class="pill c">Para equipas técnicas</span><h2>Full Stack <span class="gt">Developer</span></h2><p>Esta parte é para recrutadores e programadores: as tecnologias que uso e em que projetos.</p></div>
-  <div class="tec">
-    <div class="skills" id="tskills"></div>
-    <div class="glass cbox"><h3>Tecnologias por projeto</h3><ul id="tproj"></ul><a class="btn o" href="https://github.com/varellacellso" target="_blank" rel="noopener">Ver GitHub</a></div>
-  </div>
-</div></section>
-
 <style>
 .ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:stretch}
 .cbox{padding:clamp(26px,4vw,40px)}
@@ -324,7 +338,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;font-weight:600}footer nav a:hov
 </div></section>
 <footer><div class="wrap">
   <span>© 2026 Celso Patrick Ribeiro Varela · Praia, Cabo Verde</span>
-  <nav><a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#tecnico">Para equipas técnicas</a><a href="#contacto">Contacto</a><a href="https://github.com/varellacellso" target="_blank" rel="noopener">GitHub ↗</a></nav>
+  <nav><a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#competencias">Skills</a><a href="#contacto">Contacto</a><a href="https://github.com/varellacellso" target="_blank" rel="noopener">GitHub ↗</a></nav>
 </div></footer>
 <button class="up" id="up" type="button" aria-label="Voltar ao topo"><svg class="ic" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
 
@@ -438,7 +452,7 @@ const I={
 const ic=n=>`<svg class="ic" viewBox="0 0 24 24">${I[n]}</svg>`;
 
 /* topo */
-$("htags").innerHTML=[["Clínicas","#c2468f"],["Agências de viagens","#0e8f8e"],["Assessoria migratória","#c2570c"],["Auditorias","#2f5fd0"],["Estádios","#15803d"]].map(([t,c])=>`<span style="--c:${c}">${t}</span>`).join("");
+$("htags").innerHTML=["Java","Spring Boot","Angular","TypeScript","PostgreSQL","Docker"].map(t=>`<i>${t}</i>`).join("");
 
 /* sobre */
 $("skills").innerHTML=[["Ouço primeiro","Começo por perceber como o seu negócio funciona.","var(--blue)"],["Simples de usar","Ecrãs claros, pensados para quem não é de informática.","var(--pink)"],["Em qualquer ecrã","Funciona no telemóvel, no tablet e no computador.","#0ea5a4"],["Dados protegidos","Cada pessoa entra com a sua conta e vê só o que precisa.","var(--violet)"]].map(([t,d,c])=>`<div class="glass sk" style="--c:${c}"><b>${t}</b><p>${d}</p></div>`).join("");
@@ -477,8 +491,15 @@ $("grid").innerHTML=pj.map((p,i)=>`<article class="glass pj" data-k="${esc(p.k)}
 $("filt").innerHTML=["Todos","Websites","Sistemas","Aplicações"].map((c,k)=>`<button type="button" aria-pressed="${k===0}" data-c="${c}">${c}</button>`).join("");
 $("filt").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("filt").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));document.querySelectorAll(".pj").forEach(a=>a.hidden=b.dataset.c!=="Todos"&&a.dataset.k!==b.dataset.c)});
 
-/* equipas técnicas */
-$("tskills").innerHTML=[["Backend","Java 21, Spring Boot, Spring Security, JWT, Flyway","var(--blue)"],["Frontend","Angular 21, React, Astro, TypeScript, Tailwind","var(--pink)"],["Dados","PostgreSQL, modelação, relatórios em PDF","#0ea5a4"],["Entrega","Docker, GitHub Actions, Playwright, PWA","var(--violet)"]].map(([t,d,c])=>`<div class="glass sk" style="--c:${c}"><b>${t}</b><p>${d}</p></div>`).join("");
+/* skills */
+$("skg").innerHTML=[
+ ["Sistemas","Backend","A parte que não se vê: guarda a informação, faz as contas e controla quem entra.",["Java 21","Spring Boot","Spring Security","JWT","OAuth2","APIs REST"],"code","var(--blue)"],
+ ["Ecrãs e sites","Frontend","O que a pessoa vê e usa, no computador e no telemóvel.",["Angular 21","React","Astro","TypeScript","Tailwind","Three.js"],"layout","var(--pink)"],
+ ["Dados e relatórios","Bases de dados","Informação organizada, fácil de encontrar e pronta a imprimir.",["PostgreSQL","Flyway","Modelação de dados","Relatórios em PDF"],"db","#0ea5a4"],
+ ["Colocar no ar","Publicação e servidores","Pôr o sistema a funcionar na internet e mantê-lo atualizado.",["Docker","GitHub Actions","CI/CD","Administração de sistemas","Redes"],"stack","var(--violet)"],
+ ["Testes e telemóvel","Qualidade","Verificar que tudo funciona, mesmo quando falha a internet.",["Playwright","Testes automáticos","PWA","Modo offline"],"shield","#16a34a"],
+ ["Design","Antes do código","Quatro anos como designer gráfico, que ajudam a fazer ecrãs claros.",["Design gráfico","Paginação","Design responsivo"],"img","#d97706"]
+].map(([t,k,d,l,i,c])=>`<div class="glass skc" style="--c:${c}"><div class="top"><div class="dot">${ic(i)}</div><h3>${t}<small>${k}</small></h3></div><p>${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
 $("tproj").innerHTML=pj.map(p=>`<li><b>${esc(p.t)}</b><span>${p.c.map(esc).join(" · ")}</span></li>`).join("");
 
 /* galeria */
